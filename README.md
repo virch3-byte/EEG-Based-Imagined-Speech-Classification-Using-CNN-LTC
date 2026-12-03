@@ -36,8 +36,8 @@ Once you find it exists, then select it with the "+" button beside the displayed
 Then returned to the previous side bar menu by press the "x" at the upper-right conner. Check the "Input" section:
 You shall see the "NOTEBOOKS" with the original Notebook name exists, and a tiny triangle shown beside as you able to check the files within.
 
-   2. If the file path unable to check after the above step:
-Check the original Notebook. Find the "Version x of \*" button.(x is the version shown, \* is the total number of versions used to save.)
+   2. **If the file path unable to check after the above step**:
+Check the original Notebook. Find the "Version x of \*" button. (x is the version shown, \* is the total number of versions used to save.)
 (*For Stage 1 it only had 1 version so should be no issue with previous step.
 Stage 2 also should be fine with previous step.)*
 
